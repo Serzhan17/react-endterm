@@ -1,0 +1,2 @@
+import {Link} from 'react-router-dom';
+export default function Home(){return <section className="hero"><p className="eyebrow">PERSONAL FINANCE, MADE CLEAR</p><h1>Know where your money goes.</h1><p>Track income and expenses, manage category budgets, and make more informed decisions.</p><div className="actions"><Link className="button" to="/signup">Create account</Link><Link className="button secondary" to="/about">Explore Shygyn</Link></div></section>}
